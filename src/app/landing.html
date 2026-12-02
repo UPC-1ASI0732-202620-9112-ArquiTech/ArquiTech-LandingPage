@@ -108,33 +108,33 @@
       </ol>
     </div>
   </div>
-</section>
-@if (!fragmentBase()) {
-  <section id="about-the-product" class="section" aria-labelledby="about-the-product-title">
-    <div class="container product-video">
-      <div class="section-heading">
-        <p class="eyebrow">{{ 'productVideo.label' | translate }}</p>
-        <h2 id="about-the-product-title">{{ 'productVideo.title' | translate }}</h2>
-        <p>{{ 'productVideo.description' | translate }}</p>
-        <p>{{ 'productVideo.support' | translate }}</p>
+  @if (!fragmentBase()) {
+    <section id="about-the-product" class="section" aria-labelledby="about-the-product-title">
+      <div class="container product-video">
+        <div class="section-heading">
+          <p class="eyebrow">{{ 'productVideo.label' | translate }}</p>
+          <h2 id="about-the-product-title">{{ 'productVideo.title' | translate }}</h2>
+          <p>{{ 'productVideo.description' | translate }}</p>
+          <p>{{ 'productVideo.support' | translate }}</p>
+        </div>
+        <iframe
+          class="product-video-player"
+          src="https://www.youtube-nocookie.com/embed/pu3Juefr8Ec"
+          [title]="'productVideo.playerTitle' | translate"
+          width="960"
+          height="540"
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+        <a class="button secondary" href="https://youtu.be/pu3Juefr8Ec" target="_blank" rel="noopener noreferrer">
+          {{ 'productVideo.external' | translate }}
+        </a>
       </div>
-      <iframe
-        class="product-video-player"
-        src="https://www.youtube-nocookie.com/embed/pu3Juefr8Ec"
-        [title]="'productVideo.playerTitle' | translate"
-        width="960"
-        height="540"
-        loading="lazy"
-        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen
-        referrerpolicy="strict-origin-when-cross-origin"
-      ></iframe>
-      <a class="button secondary" href="https://youtu.be/pu3Juefr8Ec" target="_blank" rel="noopener noreferrer">
-        {{ 'productVideo.external' | translate }}
-      </a>
-    </div>
-  </section>
-}
+    </section>
+  }
+</section>
 <section
   at-landing-plans
   id="plans"
