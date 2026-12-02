@@ -94,6 +94,14 @@
     "caption": "Video del producto disponible en el reporte del proyecto.",
     "external": "Ver en YouTube"
   },
+  "productVideo": {
+    "label": "CONOCE ARQUITECH",
+    "title": "Descubre ArquiTech en acción",
+    "description": "Conoce cómo ArquiTech facilita la gestión, supervisión y seguimiento de proyectos de construcción mediante una plataforma que centraliza la información y ofrece funcionalidades especialmente diseñadas para supervisores de obra y contratantes.",
+    "support": "Descubre nuestras aplicaciones Web y Mobile, sus principales funcionalidades y los beneficios que ofrecen para la gestión de tus proyectos.",
+    "playerTitle": "ArquiTech — About-the-Product Intro Video",
+    "external": "Ver video en YouTube"
+  },
   "modes": {
     "label": "PLAN DEL SERVICIO SAAS",
     "title": "Un único plan para gestionar tu construcción.",

@@ -828,6 +828,25 @@ section[id] {
   border: 1px solid var(--border);
   border-radius: 12px;
 }
+.product-video {
+  max-width: 960px;
+  text-align: center;
+}
+.product-video .section-heading p:not(.eyebrow) {
+  max-width: 720px;
+  margin: 16px auto 0;
+  font-size: 17px;
+}
+.product-video-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--navy);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 24px;
+}
 @media (max-width: 800px) {
   .product-overview .steps {
     grid-template-columns: 1fr;
