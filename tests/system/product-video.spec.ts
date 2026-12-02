@@ -12,13 +12,13 @@ test('the public product video is accessible, translated and responsive', async 
   const section = page.locator('#about-the-product');
   const player = section.locator('iframe');
   await expect(section.getByRole('heading', { name: 'Descubre ArquiTech en acción' })).toBeVisible();
-  await expect(player).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/pu3Juefr8Ec');
+  await expect(player).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/Les0B-XiSuE');
   await expect(player).toHaveAttribute('title', 'ArquiTech — About-the-Product Intro Video');
   await expect(player).toHaveAttribute('loading', 'lazy');
   await expect(player).toHaveAttribute('allowfullscreen', '');
   await expect(section.getByRole('link', { name: 'Ver video en YouTube' })).toHaveAttribute(
     'href',
-    'https://youtu.be/pu3Juefr8Ec',
+    'https://youtu.be/Les0B-XiSuE',
   );
 
   await page.locator('.language-toggle').click();
