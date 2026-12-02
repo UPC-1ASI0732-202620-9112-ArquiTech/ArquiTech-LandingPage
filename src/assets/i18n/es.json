@@ -131,7 +131,11 @@
     "missionTitle": "Misión",
     "mission": "Brindar soluciones digitales que optimicen la gestión de obras en pequeñas y medianas empresas, facilitando la administración de recursos y el seguimiento para impulsar eficiencia, transparencia y decisiones informadas.",
     "visionTitle": "Visión",
-    "vision": "Ser una plataforma líder en Latinoamérica en la digitalización de procesos constructivos para pequeñas y medianas empresas, con tecnología accesible y enfocada en sus usuarios."
+    "vision": "Ser una plataforma líder en Latinoamérica en la digitalización de procesos constructivos para pequeñas y medianas empresas, con tecnología accesible y enfocada en sus usuarios.",
+    "videoTitle": "Conoce al equipo",
+    "videoDescription": "Cada integrante de Foundex cuenta qué hizo en ArquiTech, qué aprendió y cómo trabajamos juntos durante el proyecto.",
+    "videoPlayerTitle": "Foundex — Video About-the-Team",
+    "videoExternal": "Ver video del equipo en YouTube"
   },
   "cta": {
     "label": "DA EL SIGUIENTE PASO",

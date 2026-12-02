@@ -157,6 +157,26 @@
         </figure>
       }
     </div>
+    @if (!fragmentBase()) {
+      <div class="team-video" aria-labelledby="team-video-title">
+        <h3 id="team-video-title">{{ 'team.videoTitle' | translate }}</h3>
+        <p>{{ 'team.videoDescription' | translate }}</p>
+        <iframe
+          class="product-video-player"
+          src="https://www.youtube-nocookie.com/embed/D4OGR9eWiB4"
+          [title]="'team.videoPlayerTitle' | translate"
+          width="960"
+          height="540"
+          loading="lazy"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+        ></iframe>
+        <a class="button secondary" href="https://youtu.be/D4OGR9eWiB4" target="_blank" rel="noopener noreferrer">
+          {{ 'team.videoExternal' | translate }}
+        </a>
+      </div>
+    }
     <div class="purpose-grid">
       <div class="purpose">
         <article>

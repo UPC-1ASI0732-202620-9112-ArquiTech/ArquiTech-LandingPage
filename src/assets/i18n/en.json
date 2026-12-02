@@ -131,7 +131,11 @@
     "missionTitle": "Mission",
     "mission": "Provide digital solutions that improve construction project management for small and medium businesses, supporting resource administration and tracking to encourage efficiency, transparency and informed decisions.",
     "visionTitle": "Vision",
-    "vision": "Become a leading platform in Latin America for digital construction processes in small and medium businesses, with accessible technology focused on users’ needs."
+    "vision": "Become a leading platform in Latin America for digital construction processes in small and medium businesses, with accessible technology focused on users’ needs.",
+    "videoTitle": "Meet the team",
+    "videoDescription": "Each Foundex member explains what they built for ArquiTech, what they learned and how we worked together during the project.",
+    "videoPlayerTitle": "Foundex — About-the-Team Video",
+    "videoExternal": "Watch the team video on YouTube"
   },
   "cta": {
     "label": "TAKE THE NEXT STEP",

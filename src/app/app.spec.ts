@@ -68,6 +68,17 @@ describe('ArquiTech landing shell', () => {
     expect(fixture.nativeElement.querySelector('#team .purpose')).toBeTruthy();
   });
 
+  it('embeds the About-the-Team video in the team section', async () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    await TestBed.inject(Router).navigateByUrl('/');
+    fixture.detectChanges();
+    const player = fixture.nativeElement.querySelector('#team .team-video iframe');
+    expect(player?.getAttribute('src')).toBe('https://www.youtube-nocookie.com/embed/D4OGR9eWiB4');
+    expect(fixture.nativeElement.querySelector('#team .team-video a')?.getAttribute('href')).toBe(
+      'https://youtu.be/D4OGR9eWiB4',
+    );
+  });
+
   it('renders the legal route with the shared shell', async () => {
     const fixture = TestBed.createComponent(AppComponent);
     await TestBed.inject(Router).navigateByUrl('/terms');
