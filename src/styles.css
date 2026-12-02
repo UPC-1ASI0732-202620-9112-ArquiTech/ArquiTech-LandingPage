@@ -828,6 +828,12 @@ section[id] {
   border: 1px solid var(--border);
   border-radius: 12px;
 }
+#product:has(> #about-the-product) {
+  flex-direction: column;
+}
+#product > #about-the-product {
+  width: 100%;
+}
 .product-video {
   max-width: 960px;
   text-align: center;
